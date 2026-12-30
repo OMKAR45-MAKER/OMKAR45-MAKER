@@ -45,8 +45,6 @@ MCA candidate from Sangli, Maharashtra, building practical, user-friendly full-s
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=OMKAR45-MAKER&show_icons=true&hide_border=true&bg_color=F4EDDC&title_color=1B4D2E&text_color=2C3E30&icon_color=B08028&ring_color=1B4D2E&border_radius=14" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OMKAR45-MAKER&layout=compact&hide_border=true&bg_color=F4EDDC&title_color=1B4D2E&text_color=2C3E30&border_radius=14" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=OMKAR45-MAKER&hide_border=true&background=F4EDDC&ring=1B4D2E&fire=B08028&currStreakNum=1B4D2E&sideNums=1B4D2E&currStreakLabel=B08028&sideLabels=2C3E30&dates=2C3E30" alt="Streak"/>
 
